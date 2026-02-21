@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(./images/pattern-background-desktop.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #E0E8FF;
+    position: absolute;
+    z-index: -10;
+    font-family: 'Red Hat Display', sans-serif;
+
+    
+
+}
+
+@media (max-width: 600px) {
+    body {
+        background-image: url(./images/pattern-background-mobile.svg);
+
+    }
+}
+
+
+.container {
+    display: flex;
+    min-height: 100dvh;
+    min-width: 100dvw;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+
+}
+
+.card {
+    display: flex;
+    justify-content: space-evenly;
+    height: 200px;
+    width: 200px;
+    margin: 0 auto;
+    width: clamp(280px, 90%, 350px);
+    min-height: 550px;
+    border-radius: 20px;
+    background-color: #fff;
+    background-image: url(./images/illustration-hero.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+   
+}
+
+
+.container__img{
+    overflow: hidden;
+    margin: 0;
+    height: 160px;
+    min-width: 350px;
+    border-radius: 20px 20px 0 0;
+    background-image: url(./images/illustration-hero.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+.content__container{
+    display: flex;
+    max-height: 363px;
+    min-width: 328px;
+    margin-top:180px;
+    flex-direction: column;
+    border-radius: 20px;
+
+}
+
+.content__container p{
+    padding: 10px;
+    line-height: 25px;
+    margin: 0;
+    font-size: 17px;
+    opacity: .58;
+    font-weight: 500;
+   
+}
+
+h1{
+    margin: 5px;
+}
+
+.box__song{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin: 16px 20px 0;
+    padding: 14px 16px;
+    background-color: #f7f8ff;
+    border-radius: 12px;
+    min-height: 80px;
+}
+
+.song__icon img{
+    width: 40px;
+    height: 40px;
+    display: block; /*Se comporta el elemento como un bloque, ocupando todo su espaciony respetando las propiedades como width y height*/
+}
+
+.song__info{
+    flex: 1;
+    text-align: left;
+}
+
+.song__info h2 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.song__info .text__precio{
+    margin: 4px 0 0;
+    padding: 0;
+    font-size: 14px;
+    color: #6b7280;
+    opacity: 1;
+}
+
+.box__song a{
+    font-size: 14px;
+    font-weight: 700;
+    color: #382ae1;
+}
+
+.container__buttons{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 15px 10px;
+}
+
+.container__buttons button{
+    padding: 16px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+     border: none;
+}
+
+.button__1{
+    background-color: #6600FF;
+    color: #fff;
+}
+
+.button__2{
+   
+    opacity: .58;
+}
+
+
